@@ -1,0 +1,6 @@
+/target
+/dist
+# Your own settings and local builds
+/config.json
+/config.bad.json
+/ApexWasd*.exe
